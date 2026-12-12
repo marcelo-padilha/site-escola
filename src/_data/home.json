@@ -10,14 +10,14 @@
   },
   "quick_cards": [
     {
-      "title": "Apresentação institucional",
+      "title": "Apresentação",
       "link": "/apresentacao/",
       "icon": "fas fa-edit"
     },
     {
       "title": "Matrícula",
       "link": "/matricula/",
-      "icon": "document"
+      "icon": "fa-book-open"
     },
     {
       "title": "Notícias",
